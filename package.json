@@ -1,0 +1,30 @@
+{
+  "name": "forlink-website",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/forlink101-svg/ForLink-Website.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/forlink101-svg/ForLink-Website/issues"
+  },
+  "homepage": "https://github.com/forlink101-svg/ForLink-Website#readme",
+  "dependencies": {
+    "@google/genai": "^3.9.0",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.6",
+    "mysql2": "^3.26.6"
+  }
+}
